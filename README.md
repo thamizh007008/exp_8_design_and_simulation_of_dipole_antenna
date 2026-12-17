@@ -98,20 +98,9 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ### Graphs
 
-* S11 vs frequency
-<img width="1600" height="899" alt="WhatsApp Image 2026-09-07 at 13 33 42" src="https://github.com/user-attachments/assets/940d2d45-9ab9-4e6f-82fb-d1caae76885d" />
+<img width="749" height="1280" alt="image" src="https://github.com/user-attachments/assets/045a02a9-4892-4694-9558-073f79003c57" />
+<img width="813" height="1280" alt="image" src="https://github.com/user-attachments/assets/e19ebe6a-ee16-4e6e-aac3-864b9539c86d" />
 
-
-* VSWR vs frequency
-<img width="1600" height="899" alt="WhatsApp Image 2026-09-07 at 13 33 42 (4)" src="https://github.com/user-attachments/assets/c0ea32ae-add0-4925-8fb1-fede51a7cdbd" />
-
-* 2-D E-plane and H-plane radiation patterns
-
-
-<img width="1623" height="666" alt="Screenshot 2026-09-13 093541" src="https://github.com/user-attachments/assets/a5e1f18e-996a-47b7-bcef-11dd12605305" />
-
-
----
 
 ## Precautions
 
