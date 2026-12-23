@@ -49,17 +49,7 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ---
 
-## Design Specifications
 
-| Parameter | Value |
-|---|---|
-| Operating frequency (f) | ______ GHz |
-| Wavelength, λ = c/f | ______ mm |
-| Dipole length, L = λ/2 | ______ mm |
-| Arm length, L/2 | ______ mm |
-| Conductor radius | ______ mm |
-| Feed gap | ______ mm |
-| Substrate / boundary | Radiation box (λ/4 air-buffer on all sides) |
 
 ---
 
@@ -98,8 +88,8 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ### Graphs
 
-<img width="749" height="1280" alt="image" src="https://github.com/user-attachments/assets/045a02a9-4892-4694-9558-073f79003c57" />
-<img width="813" height="1280" alt="image" src="https://github.com/user-attachments/assets/e19ebe6a-ee16-4e6e-aac3-864b9539c86d" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/d69c5849-e863-4899-a970-768681485172" />
+
 
 
 ## Precautions
